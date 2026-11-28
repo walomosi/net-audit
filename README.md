@@ -1,5 +1,7 @@
 # NetAudit
 
+> **Get the build:** [`NetAudit-1.0.0.zip`](../../releases/latest) — unzip and double-click, no install.
+
 **Stop guessing what your Windows box is talking to.** NetAudit answers three questions, per process, in real time: *who* is phoning home, *who* it's talking to, and *how much* data is moving — including Windows itself.
 
 No kernel driver, no service install, no telemetry of its own. One WinForms executable, ETW kernel events under the hood, .NET Framework 4.8.
